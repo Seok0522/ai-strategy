@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ai-strategy/static/css/main.9ee439fd.css",
+    "main.js": "/ai-strategy/static/js/main.c934a0fa.js",
+    "static/js/453.43a5fe21.chunk.js": "/ai-strategy/static/js/453.43a5fe21.chunk.js",
+    "index.html": "/ai-strategy/index.html",
+    "main.9ee439fd.css.map": "/ai-strategy/static/css/main.9ee439fd.css.map",
+    "main.c934a0fa.js.map": "/ai-strategy/static/js/main.c934a0fa.js.map",
+    "453.43a5fe21.chunk.js.map": "/ai-strategy/static/js/453.43a5fe21.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ee439fd.css",
+    "static/js/main.c934a0fa.js"
+  ]
+}
